@@ -1,0 +1,39 @@
+	body {
+  background: pink;
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive;
+  padding: 20px;
+}
+
+.sparkle {
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px hotpink; }
+  to { text-shadow: 0 0 30px red; }
+}
+
+.message {
+  font-size: 20px;
+  margin: 20px;
+}
+
+.main-photo {
+  width: 90%;
+  max-width: 300px;
+  border-radius: 20px;
+}
+
+.buttons button {
+  padding: 15px 25px;
+  font-size: 18px;
+  margin: 10px;
+}
+
+.gallery img {
+  width: 80%;
+  max-width: 250px;
+  margin: 10px;
+  border-radius: 15px;
+}
